@@ -1,0 +1,149 @@
+body{
+    margin: 0;
+    padding: 0;
+    display: block;
+    font-family: "Montserrat", sans-serif;
+    background-color: #808080;
+}
+.topnavi{
+    height: 50px;
+    width: 100%;
+    font-family: "Montserrat", sans-serif;
+    background-color: #333;
+}
+.topnavi a{
+    float: right;
+    color: white;
+    font-size: 20px;
+    text-align: center;
+    padding: 13px;
+    text-decoration: none;
+}
+.topnavi a:hover{
+    color: black;
+    background-color: white;
+}
+.top-cloud{
+    width: 450px;
+    height: 230px;
+}
+.top-container{
+    background-color: #51D1F2;
+    width: 450px;
+    height: 920px;
+    float: left;
+    display: inline-block;
+    margin-bottom: 0;
+}
+.top-container h1{
+    margin: 0 auto;
+    padding-left: 20px;
+    padding-right: 20px;
+    font-size: 55px;
+    font-family: "lobster", serif;
+    color: black;
+    text-align: center;
+}
+.second-heading{
+    margin: 0;
+    font-size: 30px;
+    text-align: center;
+}
+.biography1, .biography2{
+    text-align: justify;
+    letter-spacing: 2px;
+    font-size: 20px;
+    padding-left: 35px;
+    padding-right: 30px;
+}
+.top-container h2{
+    color: #1d2e3a;
+    text-align: center;
+}
+.middle-container{
+    float: left;
+    margin: 0;
+    padding: 0;
+    padding-top: 10px;
+    padding-left: 50px;
+}
+img{
+    width: 200px;
+    border-radius: 5px;
+}
+.skills h2{
+    font-family: "lobster", serif;
+    color: white;
+    margin-top: 0;
+    font-size: 50px;
+    padding: 0;
+    text-align: center;
+    letter-spacing: 2px;
+}
+.skill_row h1, .skill_row1 h3{
+    color: #1d2e3a;
+    font-size: 25px;
+}
+.bio_html, .bio_css{
+    letter-spacing: 1px;
+    font-size: 22px;
+    padding-left: 30px;
+    padding-right: 25px;
+    padding-bottom: 0;
+}
+.skill_row{
+    background-color: #e4f9f5;
+    padding: 40px;
+    width: 400px;
+    height: 500px;
+    text-align: center;
+    float: left;
+}
+.skill_row1{
+    background-color: #e4f9f5;
+    margin-left: 30px;
+    float: right;
+    padding: 40px;
+    width: 400px;
+    height: 500px;
+    text-align: center;
+}
+.contact_me{
+    padding: 10px;
+    text-align: center;
+    float: left;    
+}
+.contact_me h2, .contact_me h3{
+    text-align: justify;
+    padding-left: 30px;
+    padding-right: 25px;
+}
+.contact_me h2{
+    text-align: center;
+}
+.btn{
+    color: #fff;
+    border-radius: 15px;
+    padding: 15px;
+    cursor: pointer;
+    text-decoration: none;
+    background-color: rgb(111, 4, 192);
+}
+.bottom_container img{
+    width: 38px;
+    height: 38px;
+    margin-right: 7px;
+    margin-bottom: 7px;
+    padding-top: 10px;
+}
+.bottom_container p{
+    float: right;
+    margin: 0;
+    padding: 0;
+    padding-top: 0;
+    padding-left: 450px;
+    padding-right: 15px;
+}
+.bottom_container{
+    padding-left: 843px;
+}
